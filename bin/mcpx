@@ -1,0 +1,5 @@
+#!/usr/bin/env node
+import('../src/main.mjs').then(m => m.default()).catch(err => {
+  console.error('\x1b[31m' + (err && err.stack || err) + '\x1b[0m');
+  process.exit(1);
+});

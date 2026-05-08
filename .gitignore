@@ -1,0 +1,29 @@
+# deps & build
+node_modules/
+package-lock.json
+dist/
+build/
+*.tgz
+
+# runtime artifacts
+recordings/*.mcpx
+!recordings/math-quickstart.mcpx
+*.log
+.npm/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# test scratch
+bad.mcpx
+/tmp-*

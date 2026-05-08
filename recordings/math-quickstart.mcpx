@@ -1,0 +1,49 @@
+# mcpx recording
+# https://github.com/your-username/mcpx
+
+mcpx_version = "0.1.0"
+mcp_version  = "2025-03-26"
+recorded_at  = "2026-05-07T15:55:38.709Z"
+note         = "math-quickstart"
+
+[server]
+transport = "stdio"
+command   = "node"
+args      = ["examples/math-server.mjs"]
+server_info = {"name":"math-server","version":"0.1.0"}
+
+[[interaction]]
+id         = 1
+kind       = "tool_call"
+tool       = "add"
+args       = {"a":2,"b":3}
+latency_ms = 1
+response   = {"content":[{"type":"text","text":"5"}]}
+response_hash = "sha256:9b5ae2fd7df966bf591fefcf9cb80cb38adf4cc3ba5a5da2922588e17ea60ba5"
+
+[[interaction]]
+id         = 2
+kind       = "tool_call"
+tool       = "multiply"
+args       = {"a":6,"b":7}
+latency_ms = 1
+response   = {"content":[{"type":"text","text":"42"}]}
+response_hash = "sha256:4b18d94cd8dcfb66b19e3a469baa8d04a0f63afd4c3931220a269229e73a6589"
+
+[[interaction]]
+id         = 3
+kind       = "tool_call"
+tool       = "fizzbuzz"
+args       = {"n":15}
+latency_ms = 0
+response   = """
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "1\n2\nFizz\n4\nBuzz\nFizz\n7\n8\nFizz\nBuzz\n11\nFizz\n13\n14\nFizzBuzz"
+    }
+  ]
+}
+"""
+response_hash = "sha256:2507a1001f268debe9fc95aa1f896127f62f0b13a38de85683b08a4bdafe28e2"

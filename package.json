@@ -1,0 +1,35 @@
+{
+  "name": "mcpx",
+  "version": "0.1.0",
+  "description": "A fast, beautiful terminal-native debugger for Model Context Protocol servers.",
+  "type": "module",
+  "bin": {
+    "mcpx": "./bin/mcpx"
+  },
+  "main": "./src/main.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./src/main.mjs",
+    "demo": "node ./src/main.mjs connect 'node examples/math-server.mjs'",
+    "echo-server": "node examples/echo-server.mjs",
+    "math-server": "node examples/math-server.mjs",
+    "time-server": "node examples/time-server.mjs",
+    "test": "node test/run.mjs"
+  },
+  "keywords": ["mcp", "model-context-protocol", "tui", "debugger", "inspector", "claude", "anthropic", "llm"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/mcpx"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples",
+    "docs",
+    "LICENSE",
+    "README.md"
+  ]
+}
